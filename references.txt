@@ -94,7 +94,13 @@ Purpose: Checking KD Tree Balance and Rebuild Mechanics
 https://chatgpt.com/share/6afdb672-0e90-83e8-846d-920cf188d9af - first wave of debug
 
 All have a pdf folder
->>>>>>> f0ec9c4 (add llm purposes)
+AI ASSISTANCE / DEBUGGING PROVENANCE (not scientific evidence)
+
+https://chatgpt.com/share/6afdb649-4980-83e8-9203-84411ae23b1d - final debugging
+https://chatgpt.com/share/6afdb65f-ff1c-83ee-82a1-205de6839e80 - second debugging wave
+https://chatgpt.com/share/6afdb672-0e90-83e8-846d-920cf188d9af - first debugging wave
+Descriptions are from the original source list. Shared-chat contents could not
+be retrieved during verification; no support claims are made from those chats.
 
 LLM 4: More ChatGPT for least squares
 
