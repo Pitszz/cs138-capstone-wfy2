@@ -95,3 +95,7 @@ https://chatgpt.com/share/6afdb672-0e90-83e8-846d-920cf188d9af - first wave of d
 
 All have a pdf folder
 >>>>>>> f0ec9c4 (add llm purposes)
+
+LLM 4: More ChatGPT for least squares
+
+https://chatgpt.com/share/6b1cb869-6a84-83ec-b1dc-bd8d8776c7e4 - debugging + conceptual stuff
