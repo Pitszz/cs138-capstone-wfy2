@@ -6,6 +6,10 @@ library modules; knearestneighbors.py is a local module.
 
 METHOD REFERENCES
 
+Bacero, R. S., & Fillone, A. M. (2025). Impact of proposed truck routes in vehicular 
+movement in Metro Manila. Journal of the Eastern Asia Society for Transportation 
+Studies, 16, PP4226. https://doi.org/10.11175/easts.16.PP4226
+
 Cai, Y., Xu, W., & Zhang, F. (2021).
 ikd-Tree: An Incremental K-D Tree for Robotic Applications. arXiv:2102.10808.
 https://arxiv.org/abs/2102.10808
@@ -28,6 +32,9 @@ supports inverse-distance weights; Sections 2.4.3 and 2.4.5-2.4.6 describe cycli
 axis partitioning and bounded nearest-neighbor selection. The paper includes
 time as a dimension; our current tree selects a date first and uses only x/y.
 Its reported performance and pollution-validation results are not our results.
+
+Weather and Climate. (n.d.). Average monthly wind speed in Manila. 
+https://weather-and-climate.com/average-monthly-Wind-speed,manila,philippine
 
 PYTHON DOCUMENTATION
 
@@ -62,6 +69,9 @@ Python lambda functions (2026). Sorting-key syntax background.
 https://www.geeksforgeeks.org/dsa/search-and-insertion-in-k-dimensional-tree/
 Search and insertion in K dimensional tree (2025). Axis-partitioning background;
 not a source for bounded k-nearest-neighbor selection or IDW.
+
+GEOJSON FILE:
+https://github.com/faeldon/philippines-json-maps
 
 UNUSED READING NOTE
 
