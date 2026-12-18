@@ -33,7 +33,8 @@ axis partitioning and bounded nearest-neighbor selection. The paper includes
 time as a dimension; our current tree selects a date first and uses only x/y.
 Its reported performance and pollution-validation results are not our results.
 
-
+Weather and Climate. (n.d.). Average monthly wind speed in Manila. 
+https://weather-and-climate.com/average-monthly-Wind-speed,manila,philippine
 
 PYTHON DOCUMENTATION
 
